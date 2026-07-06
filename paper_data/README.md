@@ -51,3 +51,10 @@ Machine-readable table values are in `tables/`.
 
 Values containing parenthetical uncertainties are preserved as strings exactly
 as reported in the manuscript tables.
+
+## Processed Outputs
+
+Selected post-processed dpti output files are in `processed_outputs/`. These
+include compact files such as `result.json`, `hti.out`, `ti.out`, `pb.out`, and
+`dpdt.out` for the manuscript examples where the corresponding files are
+available locally. Large MD trajectories and task logs are not included.

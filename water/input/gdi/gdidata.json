@@ -1,0 +1,14 @@
+{
+  "begin": 1.0,
+  "end": 1000.0,
+  "direction": "p",
+  "initial_value": 298.0,
+  "step_value": [1, 10, 50, 100, 500, 1000],
+  "abs_tol": 10.0,
+  "rel_tol": 0.01,
+  "if_water": true,
+  "output": "gdi_job",
+  "first_step": 10.0,
+  "shift": [0.0, 0.0],
+  "verbose": true
+}
