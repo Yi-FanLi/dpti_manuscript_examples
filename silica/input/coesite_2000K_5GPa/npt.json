@@ -1,0 +1,19 @@
+{
+  "equi_conf": "conf.lmp",
+  "model": "../../models/graph_solid.pb",
+  "mass_map": [
+    28.085,
+    15.999
+  ],
+  "nsteps": 100000,
+  "timestep": 0.002,
+  "ens": "npt-aniso",
+  "temp": 2000,
+  "pres": 50000,
+  "tau_t": 0.1,
+  "tau_p": 1.0,
+  "thermo_freq": 10,
+  "dump_freq": 5000,
+  "stat_skip": 5000,
+  "stat_bsize": 100
+}

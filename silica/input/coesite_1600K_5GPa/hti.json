@@ -1,0 +1,31 @@
+{
+    "equi_conf": "nvt/out.lmp",
+    "ncopies": [
+        1,
+        1,
+        1
+    ],
+    "lambda": [
+        "0:0.1:0.02",
+        "0.1:1:0.05",
+        "1"
+    ],
+    "protect_eps": 1e-06,
+    "model": "../../models/graph_solid.pb",
+    "mass_map": [
+        28.085,
+        15.999
+    ],
+    "spring_k": 0.15,
+    "crystal": "frenkel",
+    "langevin": true,
+    "nsteps": 100000,
+    "timestep": 0.002,
+    "thermo_freq": 10,
+    "stat_skip": 3000,
+    "dump_freq": 5000,
+    "stat_bsize": 100,
+    "temp": 1600,
+    "if_meam": false,
+    "meam_model": {}
+}

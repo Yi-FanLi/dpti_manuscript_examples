@@ -1,0 +1,51 @@
+{
+  "equi_conf": "nvt/out.lmp",
+  "ncopies": [
+    1,
+    1,
+    1
+  ],
+  "lambda_soft_on": [
+    "0.000:0.030:0.002",
+    "0.030:0.060:0.005",
+    "0.060:0.160:0.010",
+    "0.160:0.300:0.020",
+    "0.300:1.000:0.050",
+    "1.0"
+  ],
+  "lambda_deep_on": [
+    "0.000:1.000:0.060",
+    "1.0"
+  ],
+  "lambda_soft_off": [
+    "0.000:1.000:0.050",
+    "1.0"
+  ],
+  "protect_eps": 1e-06,
+  "model": "../../models/graph_melt.pb",
+  "mass_map": [
+    28.08,
+    15.999
+  ],
+  "soft_param": {
+    "sigma_0_0": 3.385,
+    "sigma_0_1": 1.402,
+    "sigma_1_1": 2.913,
+    "epsilon_0_0": 0.061,
+    "epsilon_0_1": 3.205,
+    "epsilon_1_1": 0.067,
+    "activation_0_0": 0.5,
+    "activation_0_1": 0.5,
+    "activation_1_1": 0.5,
+    "n": 1,
+    "alpha_lj": 0.5,
+    "rcut": 6
+  },
+  "nsteps": 2000000,
+  "timestep": 0.002,
+  "thermo_freq": 10,
+  "stat_skip": 3000,
+  "dump_freq": 5000,
+  "stat_bsize": 100,
+  "temp": 3200
+}

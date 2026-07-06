@@ -1,0 +1,26 @@
+{
+  "phase_i": {
+    "name": "BETA_QUARTZ",
+    "equi_conf": "conf_solid.lmp",
+    "model": "../../../models/graph_solid.pb",
+    "ens": "npt-aniso"
+  },
+  "phase_ii": {
+    "name": "MELT",
+    "equi_conf": "conf_melt.lmp",
+    "model": "../../../models/graph_melt.pb",
+    "ens": "npt-iso"
+  },
+  "mass_map": [
+    28.085,
+    15.999
+  ],
+  "nsteps": 1000000,
+  "timestep": 0.002,
+  "tau_t": 0.1,
+  "tau_p": 1.0,
+  "thermo_freq": 10,
+  "dump_freq": 5000,
+  "stat_skip": 25000,
+  "stat_bsize": 100
+}

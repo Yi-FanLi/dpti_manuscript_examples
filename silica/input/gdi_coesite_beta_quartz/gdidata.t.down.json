@@ -1,0 +1,15 @@
+{
+  "begin": 1600,
+  "end": 1500,
+  "initial_value": 37500,
+  "step_value": [
+    1600,
+    1500
+  ],
+  "abs_tol": 100,
+  "rel_tol": 0.001,
+  "output": "gdi_t_1600_to_1500",
+  "first_step": 100,
+  "verbose": true,
+  "direction": "t"
+}
