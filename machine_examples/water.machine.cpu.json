@@ -1,0 +1,27 @@
+{
+  "machine": {
+    "batch_type": "slurm",
+    "context_type": "ssh",
+    "local_root": "./",
+    "remote_root": "/path/to/remote/workdir",
+    "remote_profile": {
+      "hostname": "della.princeton.edu",
+      "username": "YOUR_USERNAME",
+      "port": 22
+    }
+  },
+  "resources": {
+    "number_node": 1,
+    "cpu_per_node": 1,
+    "kwargs": {
+      "qos": "short"
+    },
+    "source_list": [
+      "activate dp-v2.2.7"
+    ],
+    "strategy": {
+      "customized_script_header_template_file": "./template.slurm"
+    },
+    "group_size": 1
+  }
+}

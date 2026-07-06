@@ -1,0 +1,32 @@
+{
+  "machine": {
+    "batch_type": "slurm",
+    "context_type": "ssh",
+    "local_root": "./",
+    "remote_root": "/path/to/remote/workdir",
+    "remote_profile": {
+      "hostname": "della.princeton.edu",
+      "username": "YOUR_USERNAME",
+      "port": 22
+    }
+  },
+  "resources": {
+    "number_node": 1,
+    "cpu_per_node": 1,
+    "gpu_per_node": 1,
+    "group_size": 1,
+    "queue_name": "gpu-short",
+    "envs": {
+      "OMP_NUM_THREADS": "1",
+      "TF_INTRA_OP_PARALLELISM_THREADS": "1",
+      "TF_INTER_OP_PARALLELISM_THREADS": "1"
+    },
+    "source_list": [
+      "activate dp-v2.2.7"
+    ],
+    "custom_flags": [
+      "#SBATCH --time=03:59:00",
+      "#SBATCH --mem-per-cpu=20G"
+    ]
+  }
+}
