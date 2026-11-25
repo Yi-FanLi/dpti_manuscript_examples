@@ -54,7 +54,5 @@ as reported in the manuscript tables.
 
 ## Processed Outputs
 
-Selected post-processed dpti output files are in `processed_outputs/`. These
-include compact files such as `result.json`, `hti.out`, `ti.out`, `pb.out`, and
-`dpdt.out` for the manuscript examples where the corresponding files are
-available locally. Large MD trajectories and task logs are not included.
+Post-processed dpti output files are stored with each example, in
+`../silica/output/` and `../water/output/`, next to the corresponding input files.
