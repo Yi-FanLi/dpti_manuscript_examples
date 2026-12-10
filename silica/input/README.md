@@ -8,6 +8,8 @@ manuscript.
   equilibrium, HTI, TTI, and pTI inputs for the crystalline anchor states.
 - `melt_3200K_5GPa/` and `melt_3300K_5GPa/` contain the corresponding inputs
   for the silica melt anchor states.
+- `melt_3300K_5GPa_noneq/` contains the nonequilibrium switching inputs for the
+  comparison with equilibrium HTI in Section V of the Supporting Information.
 - `gdi_coesite_beta_quartz/`, `gdi_coesite_melt/`, and
   `gdi_beta_quartz_melt/` contain the GDI inputs for the propagated phase
   boundaries.

@@ -1,0 +1,66 @@
+{
+  "equi_conf": "conf.lmp",
+  "protect_eps": 1e-06,
+  "model": "../../models/graph_melt.pb",
+  "mass_map": [
+    28.08,
+    15.999
+  ],
+  "soft_param": {
+    "sigma_0_0": 3.385,
+    "sigma_0_1": 1.402,
+    "sigma_1_1": 2.913,
+    "epsilon_0_0": 0.061,
+    "epsilon_0_1": 3.205,
+    "epsilon_1_1": 0.067,
+    "activation_0_0": 0.5,
+    "activation_0_1": 0.5,
+    "activation_1_1": 0.5,
+    "n": 1,
+    "alpha_lj": 0.5,
+    "rcut": 6
+  },
+  "timestep": 0.002,
+  "thermo_freq": 10,
+  "temp": 3300,
+  "noneq": {
+    "switch_steps": {
+      "soft_on": [
+        50000,
+        125000,
+        500000
+      ],
+      "deep_on": [
+        125000,
+        250000,
+        500000,
+        1000000
+      ],
+      "soft_off": [
+        125000,
+        250000,
+        500000,
+        1000000
+      ]
+    },
+    "ncycles": 4,
+    "equi_steps_start": {
+      "soft_on": 25000,
+      "deep_on": 50000,
+      "soft_off": 100000
+    },
+    "equi_steps_end": {
+      "soft_on": 25000,
+      "deep_on": 250000,
+      "soft_off": 250000
+    },
+    "lambda_start": {
+      "soft_on": 0,
+      "deep_on": 0,
+      "soft_off": 1
+    },
+    "langevin": true,
+    "tau_t": 0.1,
+    "seed": 20261208
+  }
+}

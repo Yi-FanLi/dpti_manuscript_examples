@@ -1,0 +1,8 @@
+quantity,equilibrium_hti_4ns_per_lambda,equilibrium_hti_1ns_per_lambda,nonequilibrium_switching
+DeltaA1_eV_atom,-0.60564(3),-0.60555(14),-0.60543(35)
+DeltaA2_eV_atom,-326.30949(29),-326.30736(78),-326.30936(77)
+DeltaA3_eV_atom,1.79750(25),1.79653(66),1.79768(119)
+G_eV_atom,-328.18512(39),-328.18387(103),-328.18461(146)
+G_minus_Gref_meV_atom,,+1.3 +- 1.0,+0.5 +- 1.5
+md_steps_mlip_steps_2_3,9.6e7,2.4e7,1.9e7
+md_steps_lj_only_step_1,3.2e8,2.0e7,4.2e6

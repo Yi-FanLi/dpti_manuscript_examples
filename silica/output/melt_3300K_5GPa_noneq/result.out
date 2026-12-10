@@ -1,0 +1,15 @@
+# fe of ideal gas :      -3.462737346361
+# soft_on   t_s =    100.0 ps  n =  4  dA =    -0.6041043678 +- 1.06e-03  Q = 9.314e-03 eV/atom
+# soft_on   t_s =    250.0 ps  n =  4  dA =    -0.6053751674 +- 3.51e-04  Q = 4.258e-03 eV/atom
+# soft_on   t_s =   1000.0 ps  n =  4  dA =    -0.6054343969 +- 3.52e-04  Q = 7.511e-04 eV/atom
+# deep_on   t_s =    250.0 ps  n =  4  dA =  -326.3073563075 +- 1.12e-03  Q = 5.856e-03 eV/atom
+# deep_on   t_s =    500.0 ps  n =  4  dA =  -326.3059230489 +- 8.79e-04  Q = 4.147e-03 eV/atom
+# deep_on   t_s =   1000.0 ps  n =  4  dA =  -326.3091107110 +- 2.47e-04  Q = 2.404e-03 eV/atom
+# deep_on   t_s =   2000.0 ps  n =  4  dA =  -326.3093624585 +- 7.69e-04  Q = 2.009e-03 eV/atom
+# soft_off  t_s =    250.0 ps  n =  4  dA =     1.7952576717 +- 1.46e-03  Q = 5.554e-03 eV/atom
+# soft_off  t_s =    500.0 ps  n =  4  dA =     1.7938919703 +- 1.14e-03  Q = 3.803e-03 eV/atom
+# soft_off  t_s =   1000.0 ps  n =  4  dA =     1.7963429054 +- 6.28e-04  Q = 3.123e-03 eV/atom
+# soft_off  t_s =   2000.0 ps  n =  4  dA =     1.7976803944 +- 1.19e-03  Q = 2.005e-03 eV/atom
+# pv = 0.3952487000 +- 1.294e-04 eV/atom
+# gibbs free energy, t_s = 125000 steps in every step:    -328.184962449558 +- 1.873e-03 eV/atom
+# gibbs free energy, t_s = 500000 steps in every step:    -328.185690848856 +- 7.719e-04 eV/atom

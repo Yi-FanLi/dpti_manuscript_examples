@@ -1,0 +1,59 @@
+clear
+# --------------------- VARIABLES-------------------------
+variable        THERMO_FREQ     equal 10
+variable        TEMP            equal 3300.000000
+variable        TAU_T           equal 0.100000
+variable        NSTEPS_EQUI_START equal 25000
+variable        NSTEPS_SWITCH   equal 500000
+variable        NSTEPS_EQUI_END equal 25000
+variable        LAMBDA          equal 0
+variable        ZERO            equal 0
+variable        STEP            equal step
+# ---------------------- INITIALIZAITION ------------------
+units           metal
+boundary        p p p
+atom_style      atomic
+# --------------------- ATOM DEFINITION ------------------
+box             tilt large
+read_data       conf.lmp
+change_box      all triclinic
+mass            1 28.080000
+mass            2 15.999000
+# --------------------- FORCE FIELDS ---------------------
+pair_style      lj/cut/soft 1.000000 0.500000 6.000000
+pair_coeff      1 1 0.061000 3.385000 0.500000
+pair_coeff      1 2 3.205000 1.402000 0.500000
+pair_coeff      2 2 0.067000 2.913000 0.500000
+fix             tot_pot all adapt/fep 1 pair lj/cut/soft epsilon * * v_LAMBDA scale yes reset yes
+variable        EPSILON_1_1 equal 0.061000
+variable        EPSILON_1_2 equal 3.205000
+variable        EPSILON_2_2 equal 0.067000
+compute         e_diff all fep ${TEMP} pair lj/cut/soft epsilon 1 1 v_EPSILON_1_1 pair lj/cut/soft epsilon 1 2 v_EPSILON_1_2 pair lj/cut/soft epsilon 2 2 v_EPSILON_2_2
+variable        e_diff equal c_e_diff[1]
+# --------------------- MD SETTINGS ----------------------
+neighbor        1.0 bin
+timestep        0.002
+thermo          ${THERMO_FREQ}
+thermo_style    custom step ke pe etotal temp press vol v_LAMBDA v_e_diff
+thermo_modify   format 8 %.10e format 9 %.16e
+fix             1 all nve
+fix             2 all langevin ${TEMP} ${TEMP} ${TAU_T} 2039584 zero yes
+# --------------------- INITIALIZE -----------------------
+velocity        all create ${TEMP} 12905427 dist gaussian
+velocity        all zero linear
+# --------------------- EQUILIBRATION AT THE START ------
+run             ${NSTEPS_EQUI_START}
+# --------------------- SWITCH 0 -> 1 --------------
+variable        LAMBDA          equal ramp(0,1)
+fix             sw1 all print ${THERMO_FREQ} "${STEP} ${LAMBDA} ${e_diff}" file switch.forward.out screen no title "# step lambda dU/dlambda[eV]"
+run             ${NSTEPS_SWITCH}
+unfix           sw1
+# --------------------- EQUILIBRATION AT THE END --------
+variable        LAMBDA          equal 1
+run             ${NSTEPS_EQUI_END}
+# --------------------- SWITCH 1 -> 0 --------------
+variable        LAMBDA          equal ramp(1,0)
+fix             sw2 all print ${THERMO_FREQ} "${STEP} ${LAMBDA} ${e_diff}" file switch.backward.out screen no title "# step lambda dU/dlambda[eV]"
+run             ${NSTEPS_SWITCH}
+unfix           sw2
+write_data      out.lmp

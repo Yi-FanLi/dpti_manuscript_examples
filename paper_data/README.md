@@ -29,10 +29,14 @@ Rendered figures are in `figures/main/` and `figures/si/`.
 | Figure S2 | `figures/si/figure_s02_silica_pti_anchor_consistency.pdf` |
 | Figure S3 | `figures/si/figure_s03_silica_solid_tti_anchor_consistency.pdf` |
 | Figure S4 | `figures/si/figure_s04_silica_melt_tti_anchor_consistency.pdf` |
+| Figure S5 | `figures/si/figure_s05_silica_melt_noneq_switching_time.pdf` |
+| Figure S6 | `figures/si/figure_s06_silica_melt_noneq_integrands.pdf` |
 
 The plotting notebooks are in `figures/source_notebooks/`. The notebook file
 names follow the same figure-number convention as the rendered figure files.
 Figure 1 is a workflow schematic and has no numerical plotting notebook.
+Figures S5 and S6 are plotted by Python scripts with the same names, which read
+the processed outputs in `../silica/output/melt_3300K_5GPa_noneq/`.
 
 ## Tables
 
@@ -48,6 +52,7 @@ Machine-readable table values are in `tables/`.
 | Table 6 | `tables/table_06_water_npt_results.csv` |
 | Table 7 | `tables/table_07_ice_hti_contributions.csv` |
 | Table 8 | `tables/table_08_water_hti_contributions.csv` |
+| Table S2 | `tables/table_s02_silica_melt_noneq_comparison.csv` |
 
 Values containing parenthetical uncertainties are preserved as strings exactly
 as reported in the manuscript tables.

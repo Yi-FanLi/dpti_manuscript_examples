@@ -1,0 +1,23 @@
+{
+ "description": "Equilibrium HTI of the silica melt at 3300 K and 5 GPa on the refined lambda grid, 4-ns trajectories per lambda point, first 0.5 ns discarded, uncertainties from 250-ps blocks",
+ "units": "eV/atom",
+ "steps": {
+  "00.soft_on": {
+   "dA": -0.6056368389060403,
+   "dA_err": 3.151989689430997e-05,
+   "n_lambda": 161
+  },
+  "01.deep_on": {
+   "dA": -326.309488646396,
+   "dA_err": 0.0002946016245289753,
+   "n_lambda": 27
+  },
+  "02.soft_off": {
+   "dA": 1.7974983385718697,
+   "dA_err": 0.00024938619230635914,
+   "n_lambda": 21
+  }
+ },
+ "G": -328.1851158137797,
+ "G_err": 0.0003872687619578987
+}
